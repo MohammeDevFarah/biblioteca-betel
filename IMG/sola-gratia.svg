@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Radiant source at top -->
+  <circle cx="32" cy="8" r="5" fill="#C8942A" opacity="0.75"/>
+  <!-- Main descending rays of grace -->
+  <line x1="32" y1="13" x2="32" y2="60" stroke="#C8942A" stroke-width="2.5" opacity="0.9" stroke-linecap="round"/>
+  <line x1="21" y1="14" x2="27" y2="60" stroke="#C8942A" stroke-width="1.8" opacity="0.65" stroke-linecap="round"/>
+  <line x1="43" y1="14" x2="37" y2="60" stroke="#C8942A" stroke-width="1.8" opacity="0.65" stroke-linecap="round"/>
+  <line x1="11" y1="18" x2="21" y2="60" stroke="#C8942A" stroke-width="1.2" opacity="0.38" stroke-linecap="round"/>
+  <line x1="53" y1="18" x2="43" y2="60" stroke="#C8942A" stroke-width="1.2" opacity="0.38" stroke-linecap="round"/>
+  <line x1="3"  y1="24" x2="15" y2="60" stroke="#C8942A" stroke-width="0.8" opacity="0.18" stroke-linecap="round"/>
+  <line x1="61" y1="24" x2="49" y2="60" stroke="#C8942A" stroke-width="0.8" opacity="0.18" stroke-linecap="round"/>
+</svg>

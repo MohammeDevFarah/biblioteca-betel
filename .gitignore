@@ -1,0 +1,44 @@
+# ── Ambiente virtual Python ───────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Cache Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+.Python
+
+# ── Banco de dados (gerado na primeira execução) ──────────────────────────────
+database/biblioteca.db
+database/*.db-journal
+database/*.db-shm
+database/*.db-wal
+
+# ── Chave de recuperação (segurança — única por instalação) ──────────────────
+database/recovery_key.txt
+
+# ── Logs e backups (dados de operação, não código) ───────────────────────────
+logs/
+backups/
+
+# ── Builds e distribuição PyInstaller ────────────────────────────────────────
+build/
+dist/
+dist_pacote/
+*.spec.bak
+
+# ── Arquivos de sistema e editor ─────────────────────────────────────────────
+.env
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+*.egg-info/
+.idea/
+.vscode/
+*.suo
+*.user
